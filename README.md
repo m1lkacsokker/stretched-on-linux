@@ -2,6 +2,8 @@
 
 A lightweight, native Linux GUI for setting **custom stretched resolutions in Fortnite** (Epic Games Launcher v2 + Proton + Gamescope).
 
+![Stretched on Linux](assets/screenshot.png)
+
 ## Why?
 
 On Linux (especially Wayland), editing Fortnite's `GameUserSettings.ini` alone isn't enough for custom stretched resolutions like `1720×1080` or `1440×1080`—XWayland doesn't expose custom modes and Proton preserves aspect ratio by default.
@@ -65,3 +67,7 @@ python3 stretched_on_linux.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+*Note: This project was created with the assistance of AI.*
